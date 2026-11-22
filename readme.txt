@@ -23,7 +23,7 @@ https://www.youtube.com/watch?v=nmD0ePncAm4
 * **PSD Rendering** - High-fidelity mockups with 27 blend modes, CMYK support, and up to 10000px output resolution once a card is verified on your SudoMock account
 * **White-Label** - Fully customizable labels, button text, and colors. Once a card is verified, no third-party branding is shown to customers
 * **Seam Check and Fix** - The editor checks a customer's repeating pattern for visible seams for free, and a visible seam can be fixed for 60 credits. Both are on by default and can be turned off in the Settings tab
-* **Plans start at $25/month** - Subscriptions from $0.002 per render. Without one, $0.05 per PSD render with a $5 minimum
+* **Plans start at $25/month** - Subscriptions from $0.002 per render. Without one, from $0.05 per render with a $5 minimum
 * **Cart Integration** - Rendered mockup preview automatically attaches to cart and order
 * **HPOS Compatible** - Built for WooCommerce High-Performance Order Storage
 * **Blocks Compatible** - Works with both classic checkout and WooCommerce Blocks checkout
@@ -71,7 +71,7 @@ https://www.youtube.com/watch?v=nmD0ePncAm4
 
 = Do I need a SudoMock account? =
 
-Yes. Sign up at [sudomock.com/register](https://sudomock.com/register). New accounts start with 500 free credits and no credit card. Plans start at $25/month. Subscriptions from $0.002 per render. Without one, $0.05 per PSD render.
+Yes. Sign up at [sudomock.com/register](https://sudomock.com/register). New accounts start with 500 free credits and no credit card. Plans start at $25/month. Subscriptions from $0.002 per render. Without one, from $0.05 per render.
 
 = What happens to my PSD templates on a trial account? =
 
