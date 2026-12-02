@@ -907,14 +907,6 @@ msgstr "Dışa Aktarma Seçenekleri"
 msgid "Output format, size, and quality controls"
 msgstr "Çıktı biçimi, boyut ve kalite kontrolleri"
 
-#: includes/class-sudomock-admin.php:1222
-msgid "Zoom Controls"
-msgstr "Yakınlaştırma Kontrolleri"
-
-#: includes/class-sudomock-admin.php:1222
-msgid "Zoom in/out and percentage on canvas toolbar"
-msgstr "Tuval araç çubuğunda yakınlaştırma, uzaklaştırma ve yüzde"
-
 #: includes/class-sudomock-admin.php:1223
 msgid "Undo / Redo"
 msgstr "Geri Al / Yinele"

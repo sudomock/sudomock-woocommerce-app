@@ -866,14 +866,6 @@ msgstr ""
 msgid "Output format, size, and quality controls"
 msgstr ""
 
-#: includes/class-sudomock-admin.php:1222
-msgid "Zoom Controls"
-msgstr "ズームコントロール"
-
-#: includes/class-sudomock-admin.php:1222
-msgid "Zoom in/out and percentage on canvas toolbar"
-msgstr ""
-
 #: includes/class-sudomock-admin.php:1223
 msgid "Undo / Redo"
 msgstr "元に戻す / やり直し"

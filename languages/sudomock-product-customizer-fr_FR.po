@@ -885,14 +885,6 @@ msgstr "Options d'exportation"
 msgid "Output format, size, and quality controls"
 msgstr "Contrôles de format, taille et qualité de sortie"
 
-#: includes/class-sudomock-admin.php:1222
-msgid "Zoom Controls"
-msgstr "Contrôles de zoom"
-
-#: includes/class-sudomock-admin.php:1222
-msgid "Zoom in/out and percentage on canvas toolbar"
-msgstr "Zoom et pourcentage dans la barre d'outils du canevas"
-
 #: includes/class-sudomock-admin.php:1223
 msgid "Undo / Redo"
 msgstr "Annuler / Rétablir"

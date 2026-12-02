@@ -1261,7 +1261,6 @@ final class SudoMock_Admin {
                                 'psdShowRotation'      => array( __( 'Rotation', 'sudomock-product-customizer' ), __( 'Rotation slider for uploaded images', 'sudomock-product-customizer' ) ),
                                 'psdShowFlip'          => array( __( 'Flip', 'sudomock-product-customizer' ), __( 'Flip horizontal/vertical buttons for uploaded images', 'sudomock-product-customizer' ) ),
                                 'psdShowExportOptions' => array( __( 'Export Options', 'sudomock-product-customizer' ), __( 'Output format, size, and quality controls', 'sudomock-product-customizer' ) ),
-                                'psdShowZoomControls'  => array( __( 'Zoom Controls', 'sudomock-product-customizer' ), __( 'Zoom in/out and percentage on canvas toolbar', 'sudomock-product-customizer' ) ),
                                 'psdShowUndoRedo'      => array( __( 'Undo / Redo', 'sudomock-product-customizer' ), __( 'Undo and redo buttons with keyboard shortcuts', 'sudomock-product-customizer' ) ),
                             );
                             foreach ( $toggles as $key => $meta ) : ?>
@@ -1479,7 +1478,6 @@ final class SudoMock_Admin {
         'psdShowRotation'       => 'showRotation',
         'psdShowFlip'           => 'showFlip',
         'psdShowExportOptions'  => 'showExportOptions',
-        'psdShowZoomControls'   => 'showZoomControls',
         'psdShowUndoRedo'       => 'showUndoRedo',
         'psdAutoRender'         => 'autoRender',
         'psdAutoRenderDelay'    => 'autoRenderDelay',
@@ -1493,7 +1491,6 @@ final class SudoMock_Admin {
     const STUDIO_CONFIG_SHARED_WITH_TWO_D = array(
         'psdPrimaryActionLabel' => 'twoDCustomizePrimaryActionLabel',
         'psdShowExportOptions'  => 'twoDShowExport',
-        'psdShowZoomControls'   => 'twoDShowZoom',
     );
 
     /**
@@ -1538,7 +1535,7 @@ final class SudoMock_Admin {
             'psdPrimaryActionLabel', 'secondaryActionLabel', 'uploadText', 'headerText',
             'loadingText', 'successText',
             'psdShowAdjustments', 'psdShowColorOverlay', 'psdShowFitMode', 'psdShowPosition',
-            'psdShowSize', 'psdShowRotation', 'psdShowFlip', 'psdShowExportOptions', 'psdShowZoomControls', 'psdShowUndoRedo',
+            'psdShowSize', 'psdShowRotation', 'psdShowFlip', 'psdShowExportOptions', 'psdShowUndoRedo',
             'showSeamCheck', 'showSeamFix',
             'theme', 'psdLayout', 'psdAutoRender', 'psdAutoRenderDelay', 'maxFileSize',
         );
@@ -1576,7 +1573,7 @@ final class SudoMock_Admin {
         // Sanitize boolean fields
         $bool_keys = array(
             'psdShowAdjustments', 'psdShowColorOverlay', 'psdShowFitMode', 'psdShowPosition',
-            'psdShowSize', 'psdShowRotation', 'psdShowFlip', 'psdShowExportOptions', 'psdShowZoomControls', 'psdShowUndoRedo',
+            'psdShowSize', 'psdShowRotation', 'psdShowFlip', 'psdShowExportOptions', 'psdShowUndoRedo',
             'showSeamCheck', 'showSeamFix', 'psdAutoRender',
         );
         foreach ( $bool_keys as $key ) {

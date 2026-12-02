@@ -129,13 +129,13 @@ sudomock_expect_same( 3, SudoMock_API_Client::$sent_version, 'version sent' );
 $saved = sudomock_save_reply( array( 'headerText' => 'Design yours' ) );
 sudomock_expect_same( array( true, 4 ), array( $saved->success, $saved->data['config_version'] ), 'new version returned' );
 
-// A changed CTA label, export and zoom setting reach the photo mockup editor too.
+// A changed CTA label and export setting reach the photo mockup editor too.
 sudomock_expect_same(
     array(
-        'psdPrimaryActionLabel' => 'Buy now', 'psdShowExportOptions' => false, 'psdShowZoomControls' => true,
-        'twoDCustomizePrimaryActionLabel' => 'Buy now', 'twoDShowExport' => false, 'twoDShowZoom' => true,
+        'psdPrimaryActionLabel' => 'Buy now', 'psdShowExportOptions' => false,
+        'twoDCustomizePrimaryActionLabel' => 'Buy now', 'twoDShowExport' => false,
     ),
-    sudomock_save_config( array( 'psdPrimaryActionLabel' => 'Buy now', 'psdShowExportOptions' => false, 'psdShowZoomControls' => true ) ),
+    sudomock_save_config( array( 'psdPrimaryActionLabel' => 'Buy now', 'psdShowExportOptions' => false ) ),
     'shared settings mirrored'
 );
 

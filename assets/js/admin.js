@@ -579,7 +579,7 @@
 		headerText: 'Customize Your Design',
 		psdShowAdjustments: true, psdShowColorOverlay: true, psdShowFitMode: true,
 		psdShowPosition: true, psdShowSize: true, psdShowRotation: true, psdShowFlip: true,
-		psdShowExportOptions: true, psdShowZoomControls: true, psdShowUndoRedo: true,
+		psdShowExportOptions: true, psdShowUndoRedo: true,
 		showSeamCheck: true, showSeamFix: true,
 		psdLayout: 'full', psdAutoRender: true,
 		psdAutoRenderDelay: 800, maxFileSize: 15
@@ -817,7 +817,7 @@
 
 	function updateToggleCount() {
 		var toggleKeys = ['psdShowAdjustments', 'psdShowColorOverlay', 'psdShowFitMode', 'psdShowPosition',
-			'psdShowSize', 'psdShowRotation', 'psdShowFlip', 'psdShowExportOptions', 'psdShowZoomControls', 'psdShowUndoRedo',
+			'psdShowSize', 'psdShowRotation', 'psdShowFlip', 'psdShowExportOptions', 'psdShowUndoRedo',
 			'showSeamCheck', 'showSeamFix'];
 		var active = 0;
 		toggleKeys.forEach(function (k) { if (currentConfig && currentConfig[k]) active++; });

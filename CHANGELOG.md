@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+### Removed
+- The Zoom Controls setting. The editor shoppers use no longer has zoom, so the
+  setting controlled nothing. A value saved earlier is ignored.
+
 ## [1.5.0] - 2026-11-06
 
 ### Added
