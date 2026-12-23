@@ -79,7 +79,7 @@ A template that has not been rendered for 7 days gets three warning emails, two 
 
 = Is the product customizer white-labeled? =
 
-Once a card is verified on your SudoMock account, no SudoMock branding is visible to your customers. You can customize the button label, colors, and all customer-facing text in the Settings tab.
+No SudoMock branding is visible to your customers. You can customize the button label, colors, and all customer-facing text in the Settings tab.
 
 = Does it work with WooCommerce Blocks checkout? =
 

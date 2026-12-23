@@ -14,7 +14,7 @@ Let customers personalize products with professional PSD mockup designs in real-
 ## Features
 
 - **Real-Time PSD Rendering** — Median render 2.0 seconds, with all 27 Photoshop blend modes (measured 2026-06-17)
-- **White-Label Studio** — Customize colors, labels, logo. Once a card is verified on your SudoMock account, renders carry no SudoMock branding
+- **White-Label Studio** — Customize colors, labels, logo. Renders carry no SudoMock branding
 - **WooCommerce Native** — HPOS compatible, Checkout Blocks compatible, Gutenberg block included
 - **Mobile Optimized** — Touch-friendly controls, responsive layout, works on all devices
 - **WordPress Customizer** — 30+ button styling options with live preview (classic themes)
@@ -64,7 +64,7 @@ Free to install. Pay only for renders.
 
 The lowest self-serve rate is **$2.42 per 1,000 renders** on the annual Pro 50K plan ($1,450/year for 50,000 renders a month). Dashboard and playground are free and unlimited.
 
-New accounts start with 500 free credits, granted once. Until a card is verified, renders are watermarked and capped at 1,024 px; a card and $5 removes both.
+New accounts start with 500 free credits, granted once. Until a card is verified, renders are capped at 1,024 px; a card and $5 removes the cap.
 
 [View full pricing →](https://sudomock.com/pricing)
 
