@@ -64,7 +64,7 @@ Free to install. Pay only for renders.
 
 The lowest self-serve rate is **$2.42 per 1,000 renders** on the annual Pro 50K plan ($1,450/year for 50,000 renders a month). Dashboard and playground are free and unlimited.
 
-New accounts start with 500 free credits, granted once. Until a card is verified, renders are capped at 1,024 px; a card and $5 removes the cap.
+New accounts start with 500 free credits, granted once, and renders are capped at 1,024 px. A first balance of $5 or a plan lifts the cap.
 
 [View full pricing →](https://sudomock.com/pricing)
 

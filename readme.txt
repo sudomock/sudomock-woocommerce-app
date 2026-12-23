@@ -20,8 +20,8 @@ https://www.youtube.com/watch?v=nmD0ePncAm4
 
 = Features =
 
-* **PSD Rendering** - High-fidelity mockups with 27 blend modes, CMYK support, and up to 10000px output resolution once a card is verified on your SudoMock account
-* **White-Label** - Fully customizable labels, button text, and colors. Once a card is verified, no third-party branding is shown to customers
+* **PSD Rendering** - High-fidelity mockups with 27 blend modes, CMYK support, and up to 10000px output resolution once your SudoMock account has a first balance of $5 or a plan
+* **White-Label** - Fully customizable labels, button text, and colors. No third-party branding is shown to customers
 * **Seam Check and Fix** - The editor checks a customer's repeating pattern for visible seams for free, and a visible seam can be fixed for 60 credits. Both are on by default and can be turned off in the Settings tab
 * **Plans start at $25/month** - Subscriptions from $0.002 per render. Without one, from $0.05 per render with a $5 minimum
 * **Cart Integration** - Rendered mockup preview automatically attaches to cart and order
